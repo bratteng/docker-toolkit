@@ -1,4 +1,4 @@
-FROM alpine:3.23.3
+FROM alpine:3.25.0
 LABEL org.opencontainers.image.source https://github.com/bratteng/docker-toolkit
 
 WORKDIR /tmp/ffmpeg
